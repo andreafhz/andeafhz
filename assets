@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">RING</text><circle cx="300" cy="320" r="95" fill="none" stroke="url(#gold)" stroke-width="28"/><path d="M235 260 L300 180 L365 260 Z" fill="url(#gold)" opacity="0.95"/><circle cx="300" cy="208" r="22" fill="#f7f3ff" stroke="#d8caef" stroke-width="8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">EARRINGS</text><path d="M220 210 C220 175 280 175 280 210" fill="none" stroke="url(#gold)" stroke-width="14"/><path d="M320 210 C320 175 380 175 380 210" fill="none" stroke="url(#gold)" stroke-width="14"/><path d="M220 210 C220 310 280 310 280 210" fill="none" stroke="url(#gold)" stroke-width="18"/><path d="M320 210 C320 310 380 310 380 210" fill="none" stroke="url(#gold)" stroke-width="18"/><circle cx="250" cy="260" r="14" fill="#f7f3ff" stroke="#d8caef" stroke-width="6"/><circle cx="350" cy="260" r="14" fill="#f7f3ff" stroke="#d8caef" stroke-width="6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">NECKLACE</text><path d="M180 215 C180 360, 420 360, 420 215" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/><path d="M275 300 Q300 360 325 300 Q300 270 275 300 Z" fill="url(#gold)"/><circle cx="300" cy="305" r="12" fill="#f7f3ff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">GIFT</text><rect x="190" y="225" width="220" height="170" rx="18" fill="#f0d3df" stroke="#c79ab1" stroke-width="8"/><rect x="190" y="225" width="220" height="44" rx="18" fill="#eac5d5" stroke="#c79ab1" stroke-width="8"/><rect x="289" y="225" width="22" height="170" fill="#ffffff" opacity="0.9"/><rect x="190" y="297" width="220" height="22" fill="#ffffff" opacity="0.9"/><path d="M300 214 C277 176 230 195 250 230 C262 250 292 243 300 214 Z" fill="#ffffff"/><path d="M300 214 C323 176 370 195 350 230 C338 250 308 243 300 214 Z" fill="#ffffff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">SET</text><path d="M165 195 C165 340, 435 340, 435 195" fill="none" stroke="url(#gold)" stroke-width="14"/><path d="M285 285 Q300 325 315 285 Q300 265 285 285 Z" fill="url(#gold)"/><path d="M210 205 C210 175 255 175 255 205" fill="none" stroke="url(#gold)" stroke-width="10"/><path d="M345 205 C345 175 390 175 390 205" fill="none" stroke="url(#gold)" stroke-width="10"/><path d="M210 205 C210 275 255 275 255 205" fill="none" stroke="url(#gold)" stroke-width="12"/><path d="M345 205 C345 275 390 275 390 205" fill="none" stroke="url(#gold)" stroke-width="12"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#f3e7ee"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b88a4d"/><stop offset="1" stop-color="#e1c48b"/></linearGradient></defs><rect width="600" height="600" rx="36" fill="url(#bg)"/><circle cx="510" cy="90" r="60" fill="#f6ddeb" opacity="0.8"/><circle cx="120" cy="500" r="90" fill="#ead8f2" opacity="0.75"/><text x="300" y="80" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" letter-spacing="4" fill="#8b6878">BRACELET</text><ellipse cx="300" cy="320" rx="130" ry="85" fill="none" stroke="url(#gold)" stroke-width="22"/><circle cx="228" cy="290" r="10" fill="#fff"/><circle cx="265" cy="270" r="10" fill="#fff"/><circle cx="300" cy="265" r="10" fill="#fff"/><circle cx="335" cy="270" r="10" fill="#fff"/><circle cx="372" cy="290" r="10" fill="#fff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8c6c7d"/><stop offset="1" stop-color="#c9a4b8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#g)"/><text x="32" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="white">A</text></svg>
+
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>404 | andeafhz</title><link rel="stylesheet" href="styles.css"></head><body><main class="section"><div class="container" style="text-align:center;padding-top:10vh"><span class="eyebrow">404</span><h1 style="font-size:clamp(3rem,8vw,6rem);margin:.2em 0;color:#1f1720">Page not found.</h1><p style="color:#655661">The page you requested is not available.</p><a class="btn btn-primary" href="index.html">Back to home</a></div></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>andeafhz | Elegant Jewelry</title>
+  <meta name="description" content="andeafhz — modern jewelry, elegant accessories, refined collections and timeless style.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#home" class="brand"><span class="brand-icon">A</span><span>andeafhz</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#collections">Collections</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">ELEGANT JEWELRY · TIMELESS STYLE</span>
+        <h1>Refined jewelry for modern moments.</h1>
+        <p>andeafhz is a developing jewelry brand focused on elegant accessories, refined collections and timeless presentation.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Shop the Catalog</a>
+          <a href="#collections" class="btn btn-secondary">View Collections</a>
+        </div>
+        <div class="hero-points">
+          <span>Elegant accessories</span>
+          <span>Refined collections</span>
+          <span>Timeless presentation</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <small>ANDEAFHZ SIGNATURE</small>
+        <strong>Modern jewelry with a clean, refined look.</strong>
+        <p>Discover rings, necklaces, bracelets, earrings and sets with sample pricing presentation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">COLLECTIONS</span>
+          <h2>Curated styles for every occasion.</h2>
+        </div>
+        <p>Modern jewelry categories designed around elegance, gifting and everyday style.</p>
+      </div>
+      <div class="collection-grid">
+        <article><h3>Signature Collection</h3><p>Refined pieces designed with a clean contemporary feel.</p></article>
+        <article><h3>Everyday Essentials</h3><p>Versatile accessories created for daily elegance.</p></article>
+        <article><h3>Special Occasion</h3><p>Elevated styles for events, gifts and memorable moments.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section products-section" id="products">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PRODUCT CATALOG</span>
+          <h2>Featured jewelry pieces.</h2>
+        </div>
+        <p>Preview catalog with representative product images and sample pricing presentation.</p>
+      </div>
+      <div class="notice"><strong>Catalog note:</strong> Product images are illustrative and prices shown on this page are sample catalog prices for presentation purposes.</div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="assets/ring.svg" alt="Elegant ring">
+          <div class="product-content"><span class="product-category">Ring</span><h3>Signature Gold Ring</h3><p>Minimalist ring style with a refined everyday aesthetic.</p><div class="product-meta"><strong>$59</strong><button>Add to cart</button></div></div>
+        </article>
+        <article class="product-card">
+          <img src="assets/necklace.svg" alt="Elegant necklace">
+          <div class="product-content"><span class="product-category">Necklace</span><h3>Grace Pendant Necklace</h3><p>Elegant pendant design created for timeless presentation.</p><div class="product-meta"><strong>$85</strong><button>Add to cart</button></div></div>
+        </article>
+        <article class="product-card">
+          <img src="assets/bracelet.svg" alt="Elegant bracelet">
+          <div class="product-content"><span class="product-category">Bracelet</span><h3>Classic Charm Bracelet</h3><p>Simple bracelet silhouette with polished detailing.</p><div class="product-meta"><strong>$49</strong><button>Add to cart</button></div></div>
+        </article>
+        <article class="product-card">
+          <img src="assets/earrings.svg" alt="Elegant earrings">
+          <div class="product-content"><span class="product-category">Earrings</span><h3>Luna Drop Earrings</h3><p>Refined earring style designed to complement modern looks.</p><div class="product-meta"><strong>$44</strong><button>Add to cart</button></div></div>
+        </article>
+        <article class="product-card">
+          <img src="assets/set.svg" alt="Jewelry set">
+          <div class="product-content"><span class="product-category">Set</span><h3>Refined Jewelry Set</h3><p>Coordinated necklace and earrings set with elegant styling.</p><div class="product-meta"><strong>$120</strong><button>Add to cart</button></div></div>
+        </article>
+        <article class="product-card">
+          <img src="assets/gift.svg" alt="Gift jewelry box">
+          <div class="product-content"><span class="product-category">Gift</span><h3>Gift Edition Piece</h3><p>Presentation-focused jewelry selection created for special moments.</p><div class="product-meta"><strong>$72</strong><button>Add to cart</button></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div><span class="eyebrow">ABOUT ANDEAFHZ</span><h2>Building a clean and elegant jewelry brand.</h2></div>
+      <div class="about-copy">
+        <p>andeafhz is being developed as a modern jewelry brand focused on refined accessories, elegant presentation and an organized digital experience.</p>
+        <p>Future details regarding materials, sizes, availability and collection updates can be published as the catalog grows.</p>
+        <div class="values">
+          <span>Elegance</span><span>Style</span><span>Presentation</span><span>Modern Design</span><span>Customer Experience</span><span>Refined Collections</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-heading compact"><div><span class="eyebrow">FAQ</span><h2>Frequently asked questions.</h2></div></div>
+      <div class="faq-list">
+        <details><summary>What products does andeafhz offer?</summary><p>The catalog preview includes rings, necklaces, bracelets, earrings, jewelry sets and gift-oriented pieces.</p></details>
+        <details><summary>Are the product images real catalog photos?</summary><p>The images on this version of the website are illustrative product visuals designed for presentation.</p></details>
+        <details><summary>Are the prices fixed?</summary><p>The prices shown on this version of the website are sample catalog prices and can be updated later if needed.</p></details>
+        <details><summary>Where can I find official contact information?</summary><p>Official andeafhz contact information will be published when available.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container contact-card">
+      <div>
+        <span class="eyebrow">CONTACT</span>
+        <h2>Discover the collection.</h2>
+        <p>Official andeafhz contact information will be published when available.</p>
+      </div>
+      <a class="btn btn-primary" href="https://andeafhz.github.io/">Official Website</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><a href="#home" class="brand"><span class="brand-icon">A</span><span>andeafhz</span></a><p>Elegant jewelry. Timeless style.</p></div>
+    <div class="footer-links"><a href="#collections">Collections</a><a href="#products">Products</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+    <div class="copyright">© 2026 andeafhz. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+User-agent: *
+Allow: /
+Sitemap: https://andeafhz.github.io/sitemap.xml
+
+const toggle=document.querySelector('.menu-toggle');const nav=document.querySelector('.nav-links');if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));}
+<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://andeafhz.github.io/</loc></url></urlset>
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f8f4f6;color:#241d25;line-height:1.65}a{text-decoration:none;color:inherit}img{max-width:100%;display:block}.container{width:min(1180px,calc(100% - 40px));margin:auto}.site-header{position:sticky;top:0;z-index:50;background:rgba(248,244,246,.94);backdrop-filter:blur(16px);border-bottom:1px solid #eadfe6}.nav-wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.brand-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#8c6c7d,#c9a4b8);color:#fff}.nav-links{display:flex;align-items:center;gap:24px}.nav-links a{color:#5b4c56}.nav-cta{padding:10px 16px;border-radius:999px;background:#241d25;color:#fff!important}.menu-toggle{display:none;border:0;background:transparent;font-size:1.6rem;color:#241d25}.hero{padding:86px 0 52px;background:linear-gradient(180deg,#f8f4f6 0%,#fff8fb 100%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:#8b6878;margin-bottom:14px}.hero-copy h1,.section-heading h2,.about-grid h2{margin:0 0 16px;line-height:1.08;color:#1f1720}.hero-copy h1{font-size:clamp(2.7rem,5vw,4.6rem)}.hero-copy p{font-size:1.05rem;color:#655661;max-width:620px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:999px;font-weight:700;transition:.25s ease}.btn-primary{background:#241d25;color:#fff}.btn-secondary{background:#f2e7ed;color:#241d25}.hero-points{display:flex;gap:12px;flex-wrap:wrap}.hero-points span,.values span{padding:9px 13px;border-radius:999px;background:#fff;border:1px solid #eee0e8;color:#655661;font-size:.93rem}.hero-card{background:linear-gradient(160deg,#241d25,#3b2e3c);padding:34px;border-radius:28px;color:#f9f0f5;box-shadow:0 24px 70px rgba(31,23,32,.16)}.hero-card small{display:block;letter-spacing:.12em;font-weight:800;color:#ddb9cb;margin-bottom:12px}.hero-card strong{display:block;font-size:1.8rem;line-height:1.1;margin-bottom:14px}.section{padding:82px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:30px}.section-heading h2{font-size:clamp(2rem,3vw,3rem)}.section-heading p{margin:0;max-width:520px;color:#675866}.collection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.collection-grid article{background:#fff;border:1px solid #eee0e8;border-radius:24px;padding:28px;box-shadow:0 10px 35px rgba(36,29,37,.05)}.collection-grid h3{margin:0 0 10px}.collection-grid p{margin:0;color:#665966}.products-section{background:#fff}.notice{background:#faf1f5;border:1px solid #edd7e2;color:#604d59;padding:16px 18px;border-radius:18px;margin:0 0 26px}.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.product-card{background:#fff;border:1px solid #eee1e8;border-radius:24px;overflow:hidden;box-shadow:0 16px 40px rgba(36,29,37,.06)}.product-card img{background:#fbf7f9;aspect-ratio:1/1;padding:22px}.product-content{padding:20px}.product-category{font-size:.82rem;font-weight:800;letter-spacing:.08em;color:#8b6878;text-transform:uppercase}.product-content h3{margin:10px 0}.product-content p{margin:0 0 16px;color:#675866;min-height:72px}.product-meta{display:flex;align-items:center;justify-content:space-between;gap:12px}.product-meta strong{font-size:1.22rem}.product-meta button{border:0;background:#241d25;color:#fff;padding:10px 16px;border-radius:999px;font-weight:700}.about{background:linear-gradient(180deg,#fff8fb 0%,#f8f4f6 100%)}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}.about-copy p{color:#655661}.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.faq-list{display:grid;gap:16px}.faq-list details{background:#fff;border:1px solid #eee0e8;border-radius:18px;padding:18px 20px}.faq-list summary{cursor:pointer;font-weight:700}.faq-list p{margin:12px 0 0;color:#675866}.contact-card{background:linear-gradient(145deg,#2b212c,#473747);color:#fff;border-radius:28px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact-card h2{margin:8px 0 10px;font-size:clamp(2rem,3.4vw,3rem)}.contact-card p{margin:0;color:#ecdbe4}.contact-card .eyebrow{color:#dcb5c9}.contact-card .btn-primary{background:#fff;color:#241d25}footer{padding:34px 0;border-top:1px solid #eadfe6;background:#fbf7f9}.footer-grid{display:grid;grid-template-columns:1fr auto auto;gap:20px;align-items:center}.footer-grid p,.copyright{margin:8px 0 0;color:#665966}.footer-links{display:flex;gap:18px;flex-wrap:wrap;color:#655661}@media (max-width:980px){.hero-grid,.about-grid,.collection-grid,.footer-grid{grid-template-columns:1fr}.section-heading,.contact-card{flex-direction:column;align-items:flex-start}.product-grid{grid-template-columns:repeat(2,1fr)}}@media (max-width:760px){.menu-toggle{display:block}.nav-links{position:absolute;left:20px;right:20px;top:84px;background:#fff;border:1px solid #eee0e8;border-radius:22px;padding:18px;display:none;flex-direction:column;align-items:flex-start;box-shadow:0 18px 44px rgba(36,29,37,.08)}.nav-links.open{display:flex}.hero{padding-top:62px}.product-grid{grid-template-columns:1fr}}
+
+ANDEAFHZ — GitHub Pages Upload Instructions
+
+Upload every file and folder from this ZIP directly to the root of:
+andeafhz.github.io
+
+The repository root should show:
+- index.html
+- styles.css
+- script.js
+- 404.html
+- sitemap.xml
+- robots.txt
+- .nojekyll
+- assets/
+
+Important:
+- index.html must be directly visible in the repository root.
+- Do not upload the whole containing folder as one nested folder.
+- This version includes illustrative product images and sample catalog prices.
